@@ -66,23 +66,27 @@ foreach var item in allNumbers {
 
 11.
 ```ballerina
+const REPLACE = "***-***-***";
+```
+
+12.
+```ballerina
 // Redact first phone number
     string redactedFirstNumber = phoneNoPattern.replace(conversation, REPLACE);
 ```
 
-
-12.
+13.
 ```ballerina
 io:println(redactedFirstNumber);
 ```
 
-13.
+14.
 ```ballerina
 // Redact all phone numbers
     string redactedAllNumber = phoneNoPattern.replaceAll(conversation, REPLACE);
 ```
 
-14.
+15.
 ```ballerina
 io:println(redactedAllNumber);
 ```
