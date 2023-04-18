@@ -21,7 +21,7 @@ Person 1: Great, thanks. Here's my number: 987-654-3210.`;
 
 4.
 ```ballerina
-boolean hasPhoneNumbers = converstation.includesMatch(phoneNoPattern);
+boolean hasPhoneNumbers = conversation.includesMatch(phoneNoPattern);
 ```
 
 5.
